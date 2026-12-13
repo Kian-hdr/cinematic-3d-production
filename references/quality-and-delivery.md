@@ -17,6 +17,6 @@ For portrait versions, compose for the actual crop and interface safe areas, and
 
 ## Handoff
 
-Retain the editable Blender and Unreal projects, required external assets, source/shot manifests, selected render settings, original audio and stems when available, final outputs, rights/attribution notes, and concise recovery steps. Use the user's selected destination. Verify file existence and integrity there; a queued sync or local export is not verified delivery.
+Retain the editable modeling sources and any Blender or Unreal projects used, required external assets, source/shot manifests, selected render settings, original audio and stems when available, final outputs, rights/attribution notes, and concise recovery steps. Use the user's selected destination. Verify file existence and integrity there; a queued sync or local export is not verified delivery.
 
 Report which checks passed, failed, were unavailable, or were not run. Distinguish technical validation, agent visual review, delivery, and the user's acceptance. Publishing or sending to an external audience is a separate action unless the request authorizes it.

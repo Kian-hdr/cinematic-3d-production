@@ -2,7 +2,11 @@
 
 The skill is instructions, not a Blender, Unreal, or media-software installer. Check the user's OS, CPU/GPU, GPU memory, RAM, free storage, graphics drivers, and existing project/engine version before installing or upgrading anything. A project may require its existing engine version; never upgrade it reflexively.
 
-## Required for the default pipeline
+## Optional modeling tools
+
+For a new scripted mechanical part, check whether the current agent can call the [Sculta MCP tools](https://github.com/wrong-nebula/sculta). Use the upstream setup guidance for the compatible version when installation is within scope. Verify availability with a live tool call. On a disposable part, check a known dimension and test the export in the receiving Blender or CAD application. For an assembly, check the export includes every intended part. Keep the editable script with the deliverable. Use Blender or the established CAD workflow if this route is unavailable or fails the required handoff.
+
+## Required for the default cinematic pipeline
 
 | Tool | Purpose | Readiness check |
 | --- | --- | --- |

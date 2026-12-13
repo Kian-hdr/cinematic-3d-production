@@ -1,11 +1,19 @@
 ---
 name: cinematic-3d-production
-description: Plan, create, and verify cinematic 3D stills or animations with Blender asset authoring, Unreal Engine viewport-first storyboards, continuous capture and final rendering. Use for product, architectural, scientific, or story-driven visualization when visual quality and recoverable production matter. Do not treat cinematic imagery as engineering or simulation proof.
+description: Choose a modeling workflow for new mechanical parts or existing Blender scenes, and plan, create, and verify cinematic 3D stills or films with Unreal Engine viewport proofs and final capture. Use for standalone mechanical modeling and cinematic visualization. Preserve separate CAD validation and native simulation evidence.
 ---
 
 # Cinematic 3D production
 
-Turn a visual brief into an editable, reviewable still or film. Blender is the default asset-authoring tool and Unreal Engine the default final 3D renderer. Adapt the scale of work to the request. If the user specifies another pipeline, resolve that choice with them before changing tools.
+Turn a visual brief into an editable, reviewable still or film, or produce a standalone 3D part. Follow the project's established tools and source formats.
+
+## Choose the modeling tool
+
+- **New dimension-driven parts.** Start with Sculta MCP for scripted parts such as brackets, plates, bores, and repeated features when its tools are available and suitable. Keep the editable modeling source. Inspect dimensions and units, then use STEP for CAD handoff or GLB for integration into Blender. Check required STEP geometry in the receiving CAD tool. Use the project's Blender or CAD workflow when Sculta is unavailable or unsuitable.
+- **Existing scenes and assemblies.** Use Blender to edit existing Blender files, preserve scene hierarchy, and work on fit, UVs, rigs, materials, and animation. Import new parts into the existing assembly and check scale, axes, placement, pivots, and clearance where relevant.
+- **Cinematic work.** Use Unreal Engine for scene assembly, lighting, cameras, and final capture in the default cinematic pipeline. Keep any required engineering CAD and simulation deliverables in their established workflows.
+
+Use [tool readiness](references/setup.md) for availability and a disposable handoff check. For standalone modeling, apply the relevant geometry and handoff checks. Use the story and render sections when the brief calls for cinematic output.
 
 ## Start with the brief
 
