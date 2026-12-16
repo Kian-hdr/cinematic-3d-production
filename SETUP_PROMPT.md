@@ -4,7 +4,7 @@ Paste the text below into the coding agent on the machine that will do the work.
 
 ```text
 Set up the public cinematic-3d-production skill from
-https://github.com/Kian-hdr/cinematic-3d-production
+https://github.com/Kian-hdr/cinematic-3d-production-skill
 on this machine, then verify that it is ready for a real project.
 
 1. Identify this agent's documented skill location and check for an existing

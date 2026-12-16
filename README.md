@@ -7,12 +7,12 @@ The skill is a production guide. It does not include Blender, Unreal Engine, pai
 Version **1.2.0** adds tool selection for new mechanical parts, existing Blender scenes, and Unreal capture. See [validation scope](VALIDATION.md).
 
 <p align="center">
-<a href="https://github.com/Kian-hdr/cinematic-3d-production/releases/download/v1.2.0/Cinematic_3D_Production_v1.2.0.zip"><img src="docs/assets/downloads/download_1.svg" width="240" height="48" alt="Download ZIP"></a>
+<a href="https://github.com/Kian-hdr/cinematic-3d-production-skill/releases/download/v1.2.0/Cinematic_3D_Production_v1.2.0.zip"><img src="docs/assets/downloads/download_1.svg" width="240" height="48" alt="Download ZIP"></a>
 </p>
 
-[skill ZIP · v1.2.0](https://github.com/Kian-hdr/cinematic-3d-production/releases/download/v1.2.0/Cinematic_3D_Production_v1.2.0.zip)
+[skill ZIP · v1.2.0](https://github.com/Kian-hdr/cinematic-3d-production-skill/releases/download/v1.2.0/Cinematic_3D_Production_v1.2.0.zip)
 
-[Release notes](https://github.com/Kian-hdr/cinematic-3d-production/releases/tag/v1.2.0)
+[Release notes](https://github.com/Kian-hdr/cinematic-3d-production-skill/releases/tag/v1.2.0)
 
 ## Start here
 
@@ -23,7 +23,7 @@ If you prefer manual installation, clone this repository as the skill directory:
 
 ```bash
 mkdir -p ~/.agents/skills
-git clone https://github.com/Kian-hdr/cinematic-3d-production.git ~/.agents/skills/cinematic-3d-production
+git clone https://github.com/Kian-hdr/cinematic-3d-production-skill.git ~/.agents/skills/cinematic-3d-production
 ```
 
 For Claude Code, clone into `~/.claude/skills/cinematic-3d-production` instead. A project-level installation can use `.agents/skills/` for Codex or `.claude/skills/` for Claude Code. Preserve an existing skill directory with the same name before installing; do not overwrite it. Restart or refresh the agent if it does not discover a newly installed skill. The agent must have access to the actual files and the tools needed for the work. [Codex skills documentation](https://developers.openai.com/codex/skills) and [Claude Code skills documentation](https://code.claude.com/docs/en/skills) describe their current discovery rules.
